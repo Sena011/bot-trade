@@ -1,7 +1,20 @@
 {
  "offset": 822695473,
- "ultimo": {},
- "trade": [],
+ "ultimo": {
+  "BTC/USD-1": 1798760309349
+ },
+ "trade": [
+  {
+   "data": "2026-12-31T23:38:29.297Z",
+   "asset": "BTC/USD",
+   "verso": "SHORT",
+   "entrata": 49243.07,
+   "stop": 49478.83892857143,
+   "target": 48771.53214285714,
+   "rischio": 6,
+   "risultato": null
+  }
+ ],
  "cal": {
   "quando": 1798740276085,
   "eventi": [
