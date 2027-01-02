@@ -1,7 +1,7 @@
 {
  "offset": 822695477,
  "ultimo": {
-  "BTC/USD-1": 1798815123228
+  "BTC/USD-1": 1798896345558
  },
  "trade": [
   {
@@ -21,6 +21,16 @@
    "entrata": 48978.2,
    "stop": 49203.197857142855,
    "target": 48528.20428571428,
+   "rischio": 6,
+   "risultato": null
+  },
+  {
+   "data": "2027-01-02T13:25:45.553Z",
+   "asset": "BTC/USD",
+   "verso": "SHORT",
+   "entrata": 46964.23,
+   "stop": 47152.82178571429,
+   "target": 46587.04642857143,
    "rischio": 6,
    "risultato": null
   }
